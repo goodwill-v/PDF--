@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Продуктовый каталог</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px; }
+        .card { max-width: 300px; margin: auto; border-radius: 8px; overflow: hidden; box-shadow: 0 0 10px rgba(0,0,0,.1); background-color: white; transition: transform .3s ease-in-out; }
+        .card:hover { transform: scale(1.05); }
+        h2 { color: #333; margin-top: 15px; }
+        p { color: #555; line-height: 1.5em; padding: 10px; }
+        strong { display: block; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div style="background-color:#4CAF50; height:150px;"></div>
+    <h2>{{ Товар }}</h2>
+    <p><strong>Цена:</strong> {{ Цена }} руб.</p>
+    <p><strong>Количество:</strong> {{ Количество }}</p>
+</div>
+</body>
+</html>
